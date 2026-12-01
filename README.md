@@ -12,6 +12,20 @@ An Indonesian AAC app for children who are learning to speak. The child taps sym
   <img src="docs/screenshots/phone.png" width="300" alt="The board on a phone in a three-column layout">
 </p>
 
+## App Store screenshots
+
+Ready to upload to App Store Connect, in the app's own colours and type. Each set has five slides plus an `overview.png` contact sheet.
+
+**iPhone 6.9"** (1320×2868, `docs/app-store/iphone-6.9/`)
+
+![The five iPhone App Store screenshots: the core board, the play board, the feelings board, typing a new word, and parent settings](docs/app-store/iphone-6.9/overview.png)
+
+**iPad 13"** (2752×2064 landscape, `docs/app-store/ipad-13/`)
+
+![The five iPad App Store screenshots: the core board, the play board, typing a new word, parent settings, and the board on a phone](docs/app-store/ipad-13/overview.png)
+
+The typing slide shows the voice-server note ("Dibacakan dengan suara anak Tutur…"). If the App Store build ships without the voice server, recapture that slide so it matches what reviewers see.
+
 ## Layout
 
 | Path | What it is |
