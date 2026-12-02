@@ -14,7 +14,7 @@ An Indonesian AAC app for children who are learning to speak. The child taps sym
 
 ## App Store screenshots
 
-Ready to upload to App Store Connect, in the app's own colours and type. Each set has five slides plus an `overview.png` contact sheet.
+Ready to upload to App Store Connect, in the app's own colours and type. Each set has five slides plus an `overview.png` contact sheet. [`docs/app-store/storyboard.md`](docs/app-store/storyboard.md) gives each slide's screen, copy with English translations, and purpose, plus the visual rules and when to recapture.
 
 **iPhone 6.9"** (1320×2868, `docs/app-store/iphone-6.9/`)
 
