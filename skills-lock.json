@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "skills": {
+    "app-icon": {
+      "source": "Code-with-Beto/skills",
+      "commit": "246e0c74d8e5752987cf84f3f54b7c92a40f2218",
+      "sourceType": "github",
+      "skillPath": "plugins/code-with-beto/skills/app-icon/SKILL.md",
+      "computedHash": "0d2361e3041c7d3c4bd0d67b9ed22f2588eda2483c3e98ca426d26171bc247d7"
+    },
+    "apple-search-ads": {
+      "source": "appeeky/aso-skills",
+      "commit": "0be5b8d8993c8c4b4c7622c7da4e8a5a9bc94a42",
+      "sourceType": "github",
+      "skillPath": "plugin/skills/apple-search-ads/SKILL.md",
+      "computedHash": "5842731a4390cc51a2e33522ff4a75dafbce275e6deff56658f1b8ea1607f1fb"
+    },
+    "aso-audit": {
+      "source": "appeeky/aso-skills",
+      "commit": "0be5b8d8993c8c4b4c7622c7da4e8a5a9bc94a42",
+      "sourceType": "github",
+      "skillPath": "plugin/skills/aso-audit/SKILL.md",
+      "computedHash": "cda93204af4a8411ac5d71f600c423689e162fff36a56776b45ab863d1e19b13"
+    },
+    "expo-native-ui": {
+      "source": "expo/skills",
+      "commit": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
+      "sourceType": "github",
+      "skillPath": "plugins/expo/skills/expo-native-ui/SKILL.md",
+      "computedHash": "6f2514b968534810bbabec5003d7ff9caa8553385e19fe6d6a7685ab5882e744"
+    },
+    "ios-localization": {
+      "source": "dpearson2699/swift-ios-skills",
+      "commit": "8d90fd121a263355a4fb44fd082af1416a5c1c2a",
+      "sourceType": "github",
+      "skillPath": "skills/ios-localization/SKILL.md",
+      "computedHash": "6f43b5d5d482b6b672fac6a8cf561b2e8cf6390b5d4de28d0c7fbd1993397f00"
+    },
+    "swiftui-pro": {
+      "source": "twostraws/SwiftUI-Agent-Skill",
+      "commit": "f2920b63995263f57b3e198674e89a602efba6d2",
+      "sourceType": "github",
+      "skillPath": "swiftui-pro/SKILL.md",
+      "computedHash": "5ae476da16f2b0af60385b856cdcb121a4f4675ddc06c27e81259f12e987aeb1"
+    }
+  }
+}
